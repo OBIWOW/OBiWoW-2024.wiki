@@ -9,8 +9,6 @@
 
 ## Schedule
 
-> All activities are in Loeb G70 unless otherwise noted. All times in EDT (UTC-4).
-
 #### <a name="9"></a> Monday, 9 December
 | **Time**       | **Room**        | **Activity**        | **Instructors**        |
 |:-------------:|:-------------:|:-------------:|:-------------:|
