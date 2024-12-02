@@ -1,7 +1,3 @@
-<h2>Agenda</h2>
-
-<p>&nbsp;</p>
-
 <table border="1" id="table_sched" style="border:2px solid black;">
 	<thead>
 		<tr style="border:2px solid black;">
@@ -91,5 +87,3 @@
 		</tr>
 	</tbody>
 </table>
-
-<p>&nbsp;</p>
